@@ -1,0 +1,6 @@
+{
+  "name": "NOVERA",
+  "description": "NOVERA — The Circular Material Marketplace by Team NEXORA. Connect surplus materials with buyers, recyclers, and reuse networks using transparent rule-based matching, verified exchanges, honest impact tracking, and the NOVERA Guide assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
